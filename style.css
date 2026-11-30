@@ -80,3 +80,15 @@ footer.site {
   color: var(--muted);
   font-size: 13px;
 }
+/* サイト本体（shinpoyo.com）のゲームへの導線 */
+.cta { margin: 8px 0 24px; }
+.cta a { display: inline-block; background: var(--accent); color: #fff; font-weight: 700; padding: 10px 18px; border-radius: 999px; }
+.cta a:hover { text-decoration: none; opacity: .9; }
+.play-box { background: var(--accent-soft); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 32px 0 0; }
+.play-box p { margin: 0 0 8px; }
+.play-box p:last-child { margin: 0; }
+.play-box-title { font-weight: 700; }
+.play-box-link { font-weight: 700; }
+footer.site .foot-nav { margin-bottom: 8px; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+footer.site .foot-nav a { color: var(--muted); }
+@media (prefers-color-scheme: dark) { .cta a { color: #171613; } }
